@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Exercise 2</title>
+    <style>
+        body { font-family: Arial, sans-serif;}
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        input, select, button { padding: 5px; margin: 2px; }
+        fieldset { margin-top: 20px; }
+        .actions button { margin-right: 5px; }
+        #status { color: rgba(149,149,149,0.4); font-size: 12px; }
+    </style>
+</head>
+<body>
+
+<h1>Javascript Web Output #2</h1>
+
+<table>
+    <tr>
+        <td><label for="firstName">First Name:</label></td>
+        <td><input type="text" id="firstName"></td>
+    </tr>
+    <tr>
+        <td><label for="middleName">Middle Name:</label></td>
+        <td><input type="text" id="middleName"></td>
+    </tr>
+    <tr>
+        <td><label for="lastName">Last Name:</label></td>
+        <td><input type="text" id="lastName"></td>
+    </tr>
+    <tr>
+        <td><label for="age">Age:</label></td>
+        <td><input type="number" id="age" min="1"></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>
+            <button id="insertUpdateBtn">Insert</button>
+            <button id="clearFieldsBtn">Clear</button>
+        </td>
+    </tr>
+</table>
+
+<fieldset>
+    <legend>Records</legend>
+    <p id="status">No records...</p>
+    <table id="recordsTable"></table>
+</fieldset>
+
+<div style="margin-top: 10px;">
+    <button id="clearRecordsBtn">Clear Records</button>
+    <label for="sortCriteria">Sort by:</label>
+    <select id="sortCriteria">
+        <option value="">Please Select</option>
+        <option value="firstName">First Name</option>
+        <option value="lastName">Last Name</option>
+    </select>
+    <select id="sortOrder">
+        <option value="">Please Select</option>
+        <option value="asc">A-Z</option>
+        <option value="desc">Z-A</option>
+    </select>
+    <button id="saveBtn">Save to Local Storage</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
